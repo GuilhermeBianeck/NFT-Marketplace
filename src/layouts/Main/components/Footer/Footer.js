@@ -35,7 +35,18 @@ const Footer = () => {
       </Grid>
       <Grid item xs={12}>
         <Typography align="center" variant="subtitle2" color="text.secondary" gutterBottom>
-          &copy; Bioma. {new Date().getFullYear()}. MIT
+          &copy; Bioma. {new Date().getFullYear()}. Built by{' '}
+          <Link
+            href="https://www.makeablock.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            underline="hover"
+            color="text.primary"
+            fontWeight={600}
+          >
+            Make A Block
+          </Link>
+          .
         </Typography>
       </Grid>
     </Grid>

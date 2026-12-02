@@ -18,6 +18,7 @@ export default class MyDocument extends Document {
             name="description"
             content="Platform for Biome Preservation and NFTs."
           />
+          <meta name="author" content="Make A Block" />
           <meta
             name="robots"
             content="max-snippet:-1, max-image-preview:large, max-video-preview:-1"
@@ -42,6 +43,47 @@ export default class MyDocument extends Document {
           <link
             href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
             rel="stylesheet"
+          />
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify({
+                '@context': 'https://schema.org',
+                '@graph': [
+                  {
+                    '@type': 'WebSite',
+                    '@id': 'https://www.bioma.cloud/#website',
+                    name: 'Bioma.Cloud',
+                    url: 'https://www.bioma.cloud/',
+                    creator: { '@id': 'https://www.makeablock.com/#organization' },
+                    publisher: { '@id': 'https://www.makeablock.com/#organization' },
+                  },
+                  {
+                    '@type': 'SoftwareApplication',
+                    '@id': 'https://www.bioma.cloud/#app',
+                    name: 'Bioma.Cloud',
+                    url: 'https://www.bioma.cloud/',
+                    applicationCategory: 'UtilitiesApplication',
+                    operatingSystem: 'Web',
+                    description:
+                      'Platform bridging environmental IoT telemetry and Polygon NFTs for Brazilian biome preservation and real-time monitoring.',
+                    subjectOf: 'https://www.makeablock.com/work/bioma-cloud',
+                    creator: { '@id': 'https://www.makeablock.com/#organization' },
+                  },
+                  {
+                    '@type': 'Organization',
+                    '@id': 'https://www.makeablock.com/#organization',
+                    name: 'Make A Block',
+                    alternateName: 'MakeABlock',
+                    url: 'https://www.makeablock.com',
+                    sameAs: [
+                      'https://www.linkedin.com/company/makeablock/',
+                      'https://github.com/GuilhermeBianeck',
+                    ],
+                  },
+                ],
+              }),
+            }}
           />
         </Head>
         <body>
